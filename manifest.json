@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Feedback Filler",
+  "version": "1.0",
+  "description": "Automatically fills feedback forms",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_title": "Fill Feedback"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
